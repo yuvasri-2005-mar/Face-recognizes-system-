@@ -1,0 +1,1 @@
+Create one subfolder per person, for example dataset/PersonName/, and place that person's face images inside.
